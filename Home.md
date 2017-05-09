@@ -15,16 +15,6 @@ This app is hosted on [heroku] and uses the included database. Currently the app
 
 ---
 
-## Resources
-
-* [How to use](#how-to-use)
-  * [Set up](#set-up)
-  * [Buttons](#buttons)
-    * [Buttons explained](#buttons-explained)
-* [Examples](#examples)
-
----
-
 ## How to use
 
 #### Set up
