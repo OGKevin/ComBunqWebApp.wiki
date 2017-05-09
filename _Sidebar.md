@@ -1,0 +1,5 @@
+* [How to use](#how-to-use)
+  * [Set up](#set-up)
+  * [Buttons](#buttons)
+    * [Buttons explained](#buttons-explained)
+* [Examples](#examples)
