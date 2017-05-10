@@ -7,3 +7,4 @@
   * [Run local development server](https://github.com/OGKevin/ComBunqWebApp/wiki/Contribute#-run-local-development-server)
   * [Front end](https://github.com/OGKevin/ComBunqWebApp/wiki/Contribute#-front-end-)
   * [Make pull request](https://github.com/OGKevin/ComBunqWebApp/wiki/Contribute#-make-pull-request)
+* [Progress](https://github.com/OGKevin/ComBunqWebApp/projects/1)
