@@ -9,5 +9,5 @@
   * [Make pull request](https://github.com/OGKevin/ComBunqWebApp/wiki/Contribute#-make-pull-request)
 * [Progress](https://github.com/OGKevin/ComBunqWebApp/projects/1)
 * [Code](./Code)
-  * [Callbacks](./Code#callbacks)
-    * [Register](./Code#register())
+  * [Callbacks](./Code#-callbacks)
+    * [Register](./Code#-register())
