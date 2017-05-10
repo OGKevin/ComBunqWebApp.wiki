@@ -5,7 +5,7 @@
 </p>
 <p align='center'><i>Disclaimer: Bunq itself has nothing to do with this project.
 <br>
-This app is still in <a href='https://github.com/OGKevin/ComBunqWebApp/projects'>development</a>.
+This app is still in <a href='https://github.com/OGKevin/ComBunqWebApp/projects'>development</a> and is not ready to be used with real world API keys.
  </i></p>
 
 ---
