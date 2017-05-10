@@ -15,30 +15,31 @@ If you want to run the entire app locally via the development server you must pe
   1. Clone the repo `$ git clone  https://github.com/OGKevin/ComBunqWebApp.git` and `cd` to the root directory of the project.
   2. Install the requirements via `$ pip install -r requirements.txt` and `npm install`. (You must have [pip] and [npm] installed)
   3. Set up a [postgres] database, start it and change the the following section in the settings.py
-    ```python
-    
-  else:  # pragma: no cover
-  DATABASES = {
-      'default': {
-          'ENGINE': 'django.db.backends.postgresql',
-          'NAME':  'KevinH',
-      }
-  }
-  
-    ```
+   
+   ```python
+    else:  # pragma: no cover
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql',
+            'NAME':  'KevinH',
+        }
+    }
+   ```
+
   4. Make the migrations in the database by running `$ python manage.py migrate`
   5. The local development server does not run with HTTPS enabled so you will need to disable this in the settings
-    ```python
+    
+   ```python
     
     DEBUG = True
-SECURE_SSL_REDIRECT = True  # change this to False
-SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
-ALLOWED_HOSTS = ['.combunqweb.herokuapp.com', '.127.0.0.1']
-LOGIN_URL = 'two_factor:login'
-SESSION_EXPIRE_AT_BROWSER_CLOSE = True
-SESSION_COOKIE_SECURE = True  # change this to False
+    SECURE_SSL_REDIRECT = True  # change this to False
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+    ALLOWED_HOSTS = ['.combunqweb.herokuapp.com', '.127.0.0.1']
+    LOGIN_URL = 'two_factor:login'
+    SESSION_EXPIRE_AT_BROWSER_CLOSE = True
+    SESSION_COOKIE_SECURE = True  # change this to False
 
-    ```
+   ```
   6. Now you should be able to run the local development server by running `$ python manage.py runserver`
 
 ---
