@@ -3,7 +3,7 @@
   * [Buttons](#buttons)
     * [Buttons explained](#buttons-explained)
 * [Examples](#examples)
-* [[Contribute]|Contribute]
+* [Contribute](#contribute-to-community-bunq-web-app)
   * [Run local development server](#run-local-development-server)
   * [Front end](#front-end)
   * [Make pull request](#make-pull-request)
