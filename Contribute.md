@@ -16,6 +16,7 @@ If you want to run the entire app locally via the development server you must pe
   2. Install the requirements via `$ pip install -r requirements.txt` and `npm install`. (You must have [pip] and [npm] installed)
   3. Set up a [postgres] database, start it and change the the following section in the settings.py
     ```python
+    
   else:  # pragma: no cover
   DATABASES = {
       'default': {
@@ -23,10 +24,12 @@ If you want to run the entire app locally via the development server you must pe
           'NAME':  'KevinH',
       }
   }
+  
     ```
   4. Make the migrations in the database by running `$ python manage.py migrate`
   5. The local development server does not run with HTTPS enabled so you will need to disable this in the settings
     ```python
+    
     DEBUG = True
 SECURE_SSL_REDIRECT = True  # change this to False
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
@@ -34,6 +37,7 @@ ALLOWED_HOSTS = ['.combunqweb.herokuapp.com', '.127.0.0.1']
 LOGIN_URL = 'two_factor:login'
 SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 SESSION_COOKIE_SECURE = True  # change this to False
+
     ```
   6. Now you should be able to run the local development server by running `$ python manage.py runserver`
 
