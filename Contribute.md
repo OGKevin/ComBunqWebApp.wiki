@@ -55,7 +55,7 @@ Please maintain the current folder structure. Add new files in the right folder,
   <link rel="stylesheet" href="{%static "Home/CSS/index.css"%}"/>
   ```
   
-
+In the HTML files you can encounter code like `{{description}}` and `{{balance.value}}` which are placeholders for values that will be returned from the server. For examples of what these values can be you can read it on the [bunq api docs]. Basically each [button] has its own html located in `static/{appName}/templates/mustache` and renders the data return. Via the documentation links you can se examples of the returned data.
 ```
 +-static/
   |
@@ -141,3 +141,5 @@ After you are done making your changes you can make a pull request, there are so
 [npm]:<https://www.npmjs.com>
 [postgres]:<https://www.postgresql.org>
 [PEP8]:<https://www.python.org/dev/peps/pep-0008/>
+[bunq api docs]:<https://doc.bunq.com/api/1/page/introduction>
+[Button]:<https://github.com/OGKevin/ComBunqWebApp/wiki#buttons-explained>
