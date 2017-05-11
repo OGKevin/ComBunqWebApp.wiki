@@ -14,7 +14,7 @@ callback(f, user, password [userID,[accountID]])
 |user| The currently logged in user|
 |password| The password used to encrypt the `secret`
 |userID| Specify an user id to get data from the [bunq api](user)|
-|accountID| Specify an accountID to get data from the [bunq api](account)
+|accountID| Specify an account or card id to get data from the [bunq api](account)
  ---
 ##### register()
 
