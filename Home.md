@@ -71,10 +71,11 @@ The buttons listed below are supported.
 ---
 ## Examples
 
-![example1]
-![example2]
-![example3]
-![example4]
+![1](https://j.gifs.com/nZyGBl.gif)
+![2](https://j.gifs.com/48ZWg6.gif)
+![3](https://j.gifs.com/nZyGDl.gif)
+![4](https://j.gifs.com/mwx7Bp.gif)
+
 
 ---
 
