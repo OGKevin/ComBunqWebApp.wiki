@@ -92,6 +92,8 @@ installation(username, password, API_KEY)
 |password| The password that is going to be used to encrypted the file, this passwords is needed to decrypt the file later.|
 |API_KEY|The bunq API key generated from the bunq app|
 
+https://github.com/OGKevin/ComBunqWebApp/blob/master/BunqAPI/installation.py#L14
+
 ---
 
 #### Generating json
