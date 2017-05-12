@@ -71,6 +71,11 @@ The buttons listed below are supported.
 ---
 ## Examples
 
+![5](http://i.imgur.com/pl4aoCV.png)
+![6](http://i.imgur.com/MRVgMzm.png)
+
+---
+
 ![1](https://j.gifs.com/nZyGBl.gif)
 ![2](https://j.gifs.com/48ZWg6.gif)
 ![3](https://j.gifs.com/nZyGDl.gif)
