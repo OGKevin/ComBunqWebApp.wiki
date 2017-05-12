@@ -16,7 +16,7 @@
     * [Accounts](./Code#accounts)
     * [Payment](./Code#payment)
     * [Card](./Code#card)
-  * [Installation](./Code#installation)
+  * [Installation](./Code#-installation-)
     * [Generating json](./Code#generating-json)
     * [Get GUID](./Code#get_guid)
     * [Get token](./Code#get_token)
