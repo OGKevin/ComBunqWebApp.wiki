@@ -49,7 +49,7 @@ This app is hosted on [heroku] and uses the included database. Currently the app
 
 ### Buttons
 
-To get your data you can make use of the buttons provided on the [decrypt] page. Each button will make an API call, even if you already have pressed the button before on the same session, this is because no data is getting stored.
+To get your data you can make use of the buttons provided on the [decrypt] page. Each button, except Load file, Lock user & account id and Export transactions will make an API call, even if you already have pressed the button before on the same session, this is because no data is getting stored.
 
 ##### Buttons explained
 
@@ -65,6 +65,7 @@ The buttons listed below are supported.
 | Lock user & account ID | Like load file, when this button is pressed javascript will read the values entered in the user ID & account ID. These boxes can be empty.| - |
 |Payment | Retrieves all the transactions belonging to an account. To use this button an user & account ID must be provided. | https://doc.bunq.com/api/1/call/payment |
 |Cards|Retrieves a list will all the Maestro Cards belonging to an user. When a card id is given information about a specific card is returned. |https://doc.bunq.com/api/1/call/card |
+|Export transactions| Exports the transactions shown in the table. Or the specified pages in the pages text box. <br><br> This button will donwload a csv file.| http://mobius.ovh/docs/vanilla-datatables/pages/export|
 
 
 
@@ -73,6 +74,7 @@ The buttons listed below are supported.
 
 ![5](http://i.imgur.com/pl4aoCV.png)
 ![6](http://i.imgur.com/MRVgMzm.png)
+![7](http://i.imgur.com/H1JDwgB.png)
 
 ---
 
