@@ -67,6 +67,15 @@ The buttons listed below are supported.
 |Cards|Retrieves a list will all the Maestro Cards belonging to an user. When a card id is given information about a specific card is returned. |https://doc.bunq.com/api/1/call/card |
 |Export transactions| Exports the transactions shown in the table. Or the specified pages in the pages text box. <br><br> This button will donwload a csv file.| http://mobius.ovh/docs/vanilla-datatables/pages/export|
 
+---
+
+### Export as CSV
+
+After you have successfully pressed the payment button and the transactions show up, you can:
+
+* Specify which page you want to export by adding a page number or numbers in the page text box
+* Export the current page by leaving the text box empty
+* Filter the transactions by searching for a key word in the search bar and export the results by leaving the text box empty
 
 
 ---
