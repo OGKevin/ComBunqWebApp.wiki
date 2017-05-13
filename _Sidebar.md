@@ -2,7 +2,7 @@
   * [Set up](https://github.com/OGKevin/ComBunqWebApp/wiki#set-up)
   * [Buttons](https://github.com/OGKevin/ComBunqWebApp/wiki#buttons)
     * [Buttons explained](https://github.com/OGKevin/ComBunqWebApp/wiki#buttons-explained)
-  * [Export as CSV](https://github.com/OGKevin/ComBunqWebApp/wiki#examples)
+  * [Export as CSV](https://github.com/OGKevin/ComBunqWebApp/wiki#export-as-csv)
 * [Examples](https://github.com/OGKevin/ComBunqWebApp/wiki#examples)
 * [Contribute](https://github.com/OGKevin/ComBunqWebApp/wiki/Contribute#-contribute-to-community-bunq-web-app)
   * [Run local development server](https://github.com/OGKevin/ComBunqWebApp/wiki/Contribute#-run-local-development-server)
