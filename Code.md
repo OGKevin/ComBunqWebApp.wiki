@@ -1,6 +1,6 @@
 <h3 align='center'> Callbacks </h3>
 
-The callback class handles the callbacks to the bunq api via [madeddies pyhton wrapper](wrapper). Because the wrapper is not aware of the endpoints I had to come up whit a solution which is this class.
+The callback class handles the callbacks to the bunq api via [Peter's pyhton wrapper](wrapper). Because the wrapper is not aware of the endpoints I had to come up whit a solution which is this class.
 
 https://github.com/OGKevin/ComBunqWebApp/blob/master/BunqAPI/callbacks.py
 
@@ -192,7 +192,7 @@ Collects all the data, except the GUID, from the above functions into one json, 
 
 ---
 
-[wrapper]:<https://github.com/madeddie/python-bunq>
+[wrapper]:<https://github.com/PJUllrich/Complete-Bunq-API-Python-Wrapper>
 [user]:<https://doc.bunq.com/api/1/call/user/method/get>
 [account]:<https://doc.bunq.com/api/1/call/monetary-account/method/get>
 [UUID Generator]:<https://www.uuidgenerator.net/api>
