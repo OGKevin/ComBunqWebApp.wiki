@@ -66,7 +66,7 @@ The buttons listed below are supported.
 |Payment | Retrieves all the transactions belonging to an account. To use this button an user & account ID must be provided. | https://doc.bunq.com/api/1/call/payment |
 |Cards|Retrieves a list will all the Maestro Cards belonging to an user. When a card id is given information about a specific card is returned. |https://doc.bunq.com/api/1/call/card |
 |Export transactions| Exports the transactions shown in the table. Or the specified pages in the pages text box. <br><br> This button will donwload a csv file.| http://mobius.ovh/docs/vanilla-datatables/pages/export|
-|Export invoice | Gets your latest invoice and transforms it into a PDF, this PDF gets downloaded to the user.| https://doc.bunq.com/api/1/call/invoice-by-user/method/list
+|Export invoice | Gets your latest invoice and transforms it into a PDF, this PDF gets downloaded to the user. Thx to Michiel for this.| https://doc.bunq.com/api/1/call/invoice-by-user/method/list
 
 ---
 
