@@ -31,7 +31,7 @@ After you have virtualenv en postgresql set up:
   2. Install the requirements via `$ pip install -r requirements.txt` and `npm install`. (You must have [pip] and [npm] installed)
   3. Set up a [postgres] database, start it and change the the following section in the settings.py. For more information regaring these settings see [django docs](https://docs.djangoproject.com/en/1.11/ref/settings/#databases).
    
-   ```python
+  ```python
     else:  # pragma: no cover
     DATABASES = {
         'default': {
@@ -39,7 +39,7 @@ After you have virtualenv en postgresql set up:
             'NAME':  'KevinH',
         }
     }
-   ```
+  ```
 
   4. Make the migrations in the database by running `$ python manage.py migrate`
   5. The local development server does not run with HTTPS enabled so you will need to disable this in the settings.
@@ -58,20 +58,20 @@ After you have virtualenv en postgresql set up:
   6. Before you can run the local server you must remove the proxy settings, and use your own static ip. In `apiwrapper/clients/api_client.py` remove:
     
     ```python
-    def request(self, method, endpoint, payload=None):
-          headers = self.create_headers(method, endpoint, payload)
+      def request(self, method, endpoint, payload=None):
+            headers = self.create_headers(method, endpoint, payload)
 
-          url = '%s%s' % (self._uri, endpoint)
+            url = '%s%s' % (self._uri, endpoint)
 
-          proxies = {
-              'https': str(Proxy.objects.values_list('proxy_uri', flat=True)[0])
-          } # remove this variable
-          return requests.request(
-              method, url,
-              headers=headers,
-              json=payload,
-              proxies=proxies) # remove proxy here
-    
+            proxies = {
+                'https': str(Proxy.objects.values_list('proxy_uri', flat=True)[0])
+            } # remove this variable
+            return requests.request(
+                method, url,
+                headers=headers,
+                json=payload,
+                proxies=proxies) # remove proxy here
+
     ```
   7. Now you should be able to run the local development server by running `$ python manage.py runserver`
   
