@@ -57,7 +57,7 @@ After you have virtualenv en postgresql set up:
    ```
   6. Before you can run the local server you must remove the proxy settings, and use your own static ip. In `apiwrapper/clients/api_client.py` remove:
     
-    ```python
+   ```python
       def request(self, method, endpoint, payload=None):
             headers = self.create_headers(method, endpoint, payload)
 
@@ -72,7 +72,7 @@ After you have virtualenv en postgresql set up:
                 json=payload,
                 proxies=proxies) # remove proxy here
 
-    ```
+   ```
   7. Now you should be able to run the local development server by running `$ python manage.py runserver`
   
   ![t](http://i.imgur.com/9RhCWsL.gif)
