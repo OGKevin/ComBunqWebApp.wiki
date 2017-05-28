@@ -41,9 +41,9 @@ This app is hosted on [heroku] and uses the included database. Currently the app
       }
       ```
 
-4. Head over to the, for now called, [decrypt] page to register this device. Choice the generated .json file in step 3 and enter the password you've used to encrypt the secret. Load the file and press register.
+4. Head over to the, for now called, [decrypt] page. Choice the generated .json file in step 3 and enter the password you've used to encrypt the secret and load the file.
 
-5. Now you're ready to use the [bunq api]. Before you can start requesting your data from the bunq servers, you must start a session. From the bunq api [docs][bunq api docs]:
+5. Now you're ready to use the [bunq api] with this app. From the bunq api [docs][bunq api docs]:
 
     >Sessions are temporary and expire after the same amount of time you have set for auto logout in your user account.
 
