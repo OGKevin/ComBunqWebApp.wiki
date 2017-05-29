@@ -4,8 +4,6 @@
 <img src='http://in02.hostcontrol.com/resources/2f484a06146ef7/6cb30e544b.PNG'>
 </p>
 <p align='center'><i>Disclaimer: Bunq itself has nothing to do with this project.
-<br>
-This app is still in <a href='https://github.com/OGKevin/ComBunqWebApp/projects'>development</a> and is not ready to be used with real world API keys.
  </i></p>
 
 ---
@@ -17,7 +15,7 @@ This app is hosted on [heroku] and uses the included database. Currently the app
 
 ## How to use
 
-#### Set up
+- [X] #### Set up
 1. The app works with bunq's [exported CSV] or the [bunq api]. To make use of the [bunq api] you must create an account first. That can be done on the [registration page].
 
 2. After creating an account you should generate an API key. From the bunq [website][API key]:
