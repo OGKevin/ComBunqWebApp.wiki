@@ -100,7 +100,7 @@ In the HTML files you can encounter code like `{{description}}` and `{{balance.v
   | |
   | +-JS/
   | | |
-  | | +-decrypt.js
+  | | +-my_bunq.js
   | |
   | +-templates/
   |   |
@@ -134,7 +134,7 @@ In the HTML files you can encounter code like `{{description}}` and `{{balance.v
   |
   +-BunqAPI/
   | |
-  | +-decrypt.html
+  | +-my_bunq.html
   | |
   | +-error/
   | | |

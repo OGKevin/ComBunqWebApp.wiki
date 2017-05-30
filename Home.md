@@ -39,7 +39,7 @@ This app is hosted on [heroku] and uses the included database. Currently the app
       }
       ```
 
-4. Head over to the, for now called, [decrypt] page. Choice the generated .json file in step 3 and enter the password you've used to encrypt the secret and load the file.
+4. Head over to the [My bunq] page. Choice the generated .json file in step 3 and enter the password you've used to encrypt the secret and load the file.
 
 5. Now you're ready to use the [bunq api] with this app. From the bunq api [docs][bunq api docs]:
 
@@ -47,7 +47,7 @@ This app is hosted on [heroku] and uses the included database. Currently the app
 
 ### Buttons
 
-To get your data you can make use of the buttons provided on the [decrypt] page. Each button, except Load file, Lock user & account id and Export transactions will make an API call, even if you already have pressed the button before on the same session, this is because no data is getting stored.
+To get your data you can make use of the buttons provided on the [My bunq] page. Each button, except Load file, Lock user & account id and Export transactions will make an API call, even if you already have pressed the button before on the same session, this is because no data is getting stored.
 
 ##### Buttons explained
 
@@ -106,7 +106,7 @@ An exported invoice will look like this
 [API key]:<https://www.bunq.com/nl/api>
 [API price]:<https://www.bunq.com/files/media/legal/en/20170310_Terms_bunq_API_EN_v1.1.pdf>
 [generate]:<https://combunqweb.herokuapp.com/generate>
-[decrypt]:<https://combunqweb.herokuapp.com/decrypt>
+[My bunq]:<https://combunqweb.herokuapp.com/my_bunq>
 [bunq api docs]:<https://doc.bunq.com/api/1/page/introduction>
 [example1]:<http://i.imgur.com/EN9XzYv.png>
 [example2]:<http://i.imgur.com/jA1ZCOq.png>
