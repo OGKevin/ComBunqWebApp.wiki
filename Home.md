@@ -9,8 +9,6 @@
 ---
 This app will let bunqers handle their finances on a big screen. It will make use of the [bunq api] to get the user's data, none of this data is stored on this app's server, nor will the API key, installation token and private key.
 
-This app is hosted on [heroku] and uses the included database. Currently the app is hosted on a free account, meaning that there are limitations more info about this can be found [here][heroku pricing].
-
 ---
 
 ## How to use
@@ -102,14 +100,14 @@ An exported invoice will look like this
 [bunq api]:<https://www.bunq.com/nl/api>
 [heroku]:<https://www.heroku.com>
 [heroku pricing]:<https://www.heroku.com/pricing>
-[registration page]:<https://combunqweb.herokuapp.com/account/register/>
+[registration page]:<https://bunqweb.com/account/register/>
 [API key]:<https://www.bunq.com/nl/api>
 [API price]:<https://www.bunq.com/files/media/legal/en/20170310_Terms_bunq_API_EN_v1.1.pdf>
-[generate]:<https://combunqweb.herokuapp.com/generate>
-[My bunq]:<https://combunqweb.herokuapp.com/my_bunq>
+[generate]:<https://bunqweb.com/generate>
+[My bunq]:<https://bunqweb.com/my_bunq>
 [bunq api docs]:<https://doc.bunq.com/api/1/page/introduction>
 [example1]:<http://i.imgur.com/EN9XzYv.png>
 [example2]:<http://i.imgur.com/jA1ZCOq.png>
 [example3]:<http://i.imgur.com/MgYmjyD.png>
 [example4]:<http://i.imgur.com/RoXnUg1.png>
-[exported CSV]:<https://combunqweb.herokuapp.com/Manager/>
+[exported CSV]:<https://bunqweb.com/Manager/>
